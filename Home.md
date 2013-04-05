@@ -7,7 +7,7 @@ Status: Draft
 
 # Table of Content
 
-* Cross Platform
+* Cross Platform Differences
   * [Asynchronous versus synchronous communication](wiki/Asynchronous-versus-Synchronous-Communication)
   * [`window.onload`](wiki/window.onload)
   * [`WebDialog.show` / `WebDialog.show_modal`](wiki/WebDialog.show-vs-WebDialog.show_modal)
