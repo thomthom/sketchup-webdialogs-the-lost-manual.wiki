@@ -1,9 +1,19 @@
 # SketchUp WebDialogs - The Lost Manual
 
+***
+
 ```
 Revision: 2
 Status: Draft
 ```
+
+***
+
+**Please do not add questions to the Wiki.**
+
+Create a ticket in the issue tracker or make a thread on SketchUcation: http://sketchucation.com/forums/viewforum.php?f=180
+
+***
 
 # Table of Content
 
