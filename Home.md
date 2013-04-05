@@ -9,9 +9,9 @@ Status: Draft
 
 * Cross Platform Differences
   * [Asynchronous versus synchronous communication](wiki/Asynchronous-versus-Synchronous-Communication)
-    * [JavaScript to Ruby](wiki/Asynchronous-versus-Synchronous-Communication#javascript-to-ruby)
-    * [Ruby to JavaScript](wiki/Asynchronous-versus-Synchronous-Communication#ruby-to-javascript)
-    * [Further reading](wiki/Asynchronous-versus-Synchronous-Communication#further-reading)
+     * [JavaScript to Ruby](wiki/Asynchronous-versus-Synchronous-Communication#javascript-to-ruby)
+     * [Ruby to JavaScript](wiki/Asynchronous-versus-Synchronous-Communication#ruby-to-javascript)
+     * [Further reading](wiki/Asynchronous-versus-Synchronous-Communication#further-reading)
   * [`window.onload`](wiki/window.onload)
   * [`WebDialog.show` / `WebDialog.show_modal`](wiki/WebDialog.show-vs-WebDialog.show_modal)
   * [Sizing Window](wiki/Sizing-Window)
