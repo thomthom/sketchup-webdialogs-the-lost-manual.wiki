@@ -1,3 +1,10 @@
+# SketchUp WebDialogs - The Lost Manual
+
+```
+Revision: 2
+Status: Draft
+```
+
 # Table of Content
 
 * Cross Platform
