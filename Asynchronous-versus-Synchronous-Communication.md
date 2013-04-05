@@ -18,10 +18,12 @@ Calling from Ruby to JavaScript using `.execute_script` is synchronous on both p
 
 So you can do stuff like this:
 
+**HTML**
 ```html
 <input id="sketchupPump" type="hidden">
 ```
 
+**JavaScript**
 ```JavaScript
 function add(n1, n2)
 {
@@ -29,6 +31,7 @@ function add(n1, n2)
 }
 ```
 
+**Ruby**
 ```ruby
 dialog.execute_script('add(2,3);')
 value = dialog.get_element_value('sketchupPump')
