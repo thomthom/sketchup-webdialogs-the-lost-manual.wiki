@@ -11,6 +11,7 @@ Status: Draft
   * [Asynchronous versus synchronous communication](Asynchronous-versus-Synchronous-Communication)
   * [`window.onload`](window.onload)
   * [`WebDialog.show` / `WebDialog.show_modal`](WebDialog.show-vs-WebDialog.show_modal)
+  * [Sizing Window](Sizing-Window)
   * [Quirks versus Standard versus Superstandard](Doctype---Quirks-vs-Standard-vs-Superstandard)
   * [HTML, CSS and Javascript](HTML,-CSS-and-Javascript)
 * [WebDialog.new](WebDialog.new)
