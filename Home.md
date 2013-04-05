@@ -1,0 +1,1 @@
+Welcome to the sketchup-webdialogs-the-lost-manual wiki!
