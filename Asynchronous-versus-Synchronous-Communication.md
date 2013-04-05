@@ -114,7 +114,7 @@ value = dialog.get_element_value('sketchupPump')
 
 The add JavaScript function will here take both arguments and add them together and put the value into a hidden input field with the id `'hidden_input'`.
 
-# Further reading:
+# Further reading
 
 * http://sketchucation.com/forums/viewtopic.php?f=180&t=13394
 * http://sketchucation.com/forums/viewtopic.php?f=180&t=22698
