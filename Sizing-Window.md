@@ -6,8 +6,20 @@
 
 ### Behaviour under Windows
 
-Under OSX the minimum and maximum size limits the outer window size - including window frame.
+Under Windows the minimum and maximum size limits the outer window size - including window frame.
 
 ### Behaviour under OSX
 
 Under OSX the minimum and maximum size limits the client size - excluding window frame.
+
+## `WebDialog.set_size`
+
+Sets the outer size of the dialog, not the content (client size), so we might need to consider the width of window decorations (border, titlebar). The size of window decorations can differ depending on the installed window theme, font and dpi settings, so it is good to avoid any assumptions if the exact size is important for you.
+
+As a side effect, this method brings the dialog **to the front** and it potentially gets focus (important to consider if several dialogs/tool windows are open).
+
+When the dialog is already shown, the **resizing direction** is on Windows towards bottom right and keeps the dialog's top left corner fixed.
+On OS X, it resizes the dialog's bottom left corner is fixed and is resized towards top right.
+If this poses a problem, you can measure the dialog's current position in JavaScript (`window.screenX||window.screenLeft`, `window.screenY||window.screenTop`), send it to Ruby and set that position again after resizing.
+
+Calling `set_size` and `set_position` consecutively does not guarantee that they happen simultaneously, you might notice some flickering with an in-between step.
