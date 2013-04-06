@@ -14,7 +14,7 @@ Under OSX the minimum and maximum size limits the client size - excluding window
 
 ## `WebDialog.set_size`
 
-Sets the outer size of the dialog, not the content (client size), so we might need to consider the width of window decorations (border, titlebar). The size of window decorations can differ depending on the installed window theme, font and dpi settings, so it is good to avoid any assumptions if the exact size is important for you.
+Sets the **outer size** of the dialog, not the content (client size), so we might need to consider the width of window decorations (border, titlebar). The size of window decorations can differ depending on the installed window theme, font and dpi settings, so it is good to avoid any assumptions if the exact size is important for you.
 
 As a side effect, this method brings the dialog **to the front** and it potentially gets focus (important to consider if several dialogs/tool windows are open).
 
@@ -23,3 +23,5 @@ On OS X, it resizes the dialog's bottom left corner is fixed and is resized towa
 If this poses a problem, you can measure the dialog's current position in JavaScript (`window.screenX||window.screenLeft`, `window.screenY||window.screenTop`), send it to Ruby and set that position again after resizing.
 
 Calling `set_size` and `set_position` consecutively does not guarantee that they happen simultaneously, you might notice some flickering with an in-between step.
+
+Manual resizing as well as script-induced resizing triggers the `resize` **JavaScript event**. In Internet Explorer it is triggered twice.
