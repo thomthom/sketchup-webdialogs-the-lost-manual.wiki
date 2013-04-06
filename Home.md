@@ -33,6 +33,7 @@ Create a ticket in the issue tracker or make a thread on SketchUcation: http://s
   * [Fixed window size](wiki/WebDialog.new#fixed-window-size)
   * [Scrollbars](wiki/WebDialog.new#scrollbars)
 * [HTML Paths](wiki/HTML-Paths)
+* [JavaScript events and functions](wiki/JavaScript-events-and-functions)
 * Bugs and Issues
   * [OSX `.execute_script` and quotes](wiki/OSX-.execute_script-and-quotes)
   * [WebDialog Javascript callback maximum message size](wiki/WebDialog-Javascript-callback-Maximum-message-size)
