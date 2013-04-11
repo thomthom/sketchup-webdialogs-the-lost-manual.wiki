@@ -28,3 +28,9 @@ Use `WebDialog.bring_to_front` which not only brings the dialog on top of the wi
 ## `window.close()`
 
 This works in Safari, but not in Internet Explorer. Use `WebDialog.close` in addition or instead.
+
+## `window.screenLeft` & `window.screenX`, `window.screenTop` & `window.screenY`
+
+In Internet Explorer, the `window.screenLeft` and `window.screenTop` return the position of the client area, ie. the distance of the top left corner of the webdialog content from the top left corner of the screen (the other two methods are not supported in IE<9).
+
+In WebKit all properties return the position of the window's top left corner (including window decorations).
