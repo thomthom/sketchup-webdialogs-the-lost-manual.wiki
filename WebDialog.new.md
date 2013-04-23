@@ -14,7 +14,7 @@ You can specify the arguments as either a comma separated list, or as a single `
 # Hash argument
 
 ```ruby
-keys = {
+options = {
     :dialog_title => title,
     :scrollable => false,
     :preferences_key => 'MyDialog',
@@ -23,8 +23,9 @@ keys = {
     :left => 200,
     :top => 200,
     :resizable => true,
-    :mac_only_use_nswindow => true}
-@dialog = UI::WebDialog.new(keys)
+    :mac_only_use_nswindow => true
+}
+@dialog = UI::WebDialog.new(options)
 ```
 
 But the hash exposes a new undocumented argument, `:mac_only_use_nswindow`. No further info has been given about this argument.
