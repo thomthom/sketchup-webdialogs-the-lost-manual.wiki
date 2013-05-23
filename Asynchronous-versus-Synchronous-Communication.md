@@ -112,7 +112,7 @@ dialog.execute_script('add(2,3);')
 value = dialog.get_element_value('sketchupPump')
 ```
 
-The add JavaScript function will here take both arguments and add them together and put the value into a hidden input field with the id `'hidden_input'`.
+The add JavaScript function will here take both arguments and add them together and put the value into a hidden input field with the id `'sketchupPump'`.
 
 # Further reading
 
