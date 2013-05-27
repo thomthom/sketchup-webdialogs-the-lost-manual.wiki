@@ -30,6 +30,7 @@ Create a ticket in the issue tracker or make a thread on SketchUcation: http://s
 * [WebDialog.new](wiki/WebDialog.new)
   * [Comma separated arguments](wiki/WebDialog.new#comma-separated-arguments)
   * [`Hash` arguments](wiki/WebDialog.new#hash-argument)
+  * [Remembering position and size](wiki/WebDialog.new#remembering-position-and-size)
   * [Fixed window size](wiki/WebDialog.new#fixed-window-size)
   * [Scrollbars](wiki/WebDialog.new#scrollbars)
 * [HTML Paths](wiki/HTML-Paths)
