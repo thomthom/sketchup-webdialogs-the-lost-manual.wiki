@@ -30,6 +30,10 @@ options = {
 
 But the hash exposes a new undocumented argument, `:mac_only_use_nswindow`. No further info has been given about this argument.
 
+# Remembering position and size
+
+Every time the WebDialog is moved and sized the settings is written. However, these settings are only read when `UI::WebDialog.new` is called. `webdialog.show` will display the window using the position and size of when the WebDialog was created. Because of this one has to destroy and recreate the WebDialog object everytime before calling `webdialog.show` if one want to remember last settings.
+
 # Fixed window size
 
 When you specify position and size Sketchup only uses those values the first time you create the dialog. After that it reads the last used values from the registry. That might be want to you want for resizable windows. But maybe not for windows with a fixed size which the user can't resize.
