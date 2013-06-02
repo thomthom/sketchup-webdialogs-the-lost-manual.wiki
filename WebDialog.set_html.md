@@ -9,7 +9,7 @@ w.show
 
 Under OSX the result is a HTML page with a textbox control.
 
-Under Windows you get a window which says `'<textarea>Hello</textarea>'`. In order for the content to be treated as HTML under Windows you must include at least a <body> element first.
+Under Windows you get a window which says `'<textarea>Hello</textarea>'`. In order for the content to be treated as HTML under Windows you must include at least a `<body>` element first.
 
 ```ruby
 # Cross platform compatible!
