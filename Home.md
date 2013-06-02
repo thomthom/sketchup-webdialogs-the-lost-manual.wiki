@@ -33,6 +33,7 @@ Create a ticket in the issue tracker or make a thread on SketchUcation: http://s
   * [Remembering position and size](wiki/WebDialog.new#remembering-position-and-size)
   * [Fixed window size](wiki/WebDialog.new#fixed-window-size)
   * [Scrollbars](wiki/WebDialog.new#scrollbars)
+* [WebDialog.get_element_value](wiki/WebDialog.get_element_value)
 * [HTML Paths](wiki/HTML-Paths)
 * [JavaScript events and functions](wiki/JavaScript-events-and-functions)
 * Bugs and Issues
