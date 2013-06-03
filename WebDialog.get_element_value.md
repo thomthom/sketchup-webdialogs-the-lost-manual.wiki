@@ -1,4 +1,4 @@
-Under OSX (10.8) `WebDialog.get_element_value` doesn't work for `<TEXTAREA>` and `<SELECT>` elements. It does however work under Windows for these elements.
+Under SketchUp 2013 initial release `WebDialog.get_element_value` doesn't work for `<TEXTAREA>` and `<SELECT>` elements. It does however work under older SketchUp versions for these elements. Windows versions of SketchUp never had this issue.
 
 It is unclear if this used to work under earlier OSX versions. This needs to be verified.
 
