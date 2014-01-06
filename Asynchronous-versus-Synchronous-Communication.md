@@ -77,9 +77,8 @@ w = Example.call_me
 #<UI::WebDialog:0x10a6317c>
 WebDialog.show
 .execute_script:
-callme("HelloWorld1")
+callme("HelloWorld5")
 ```
-_**TODO:** Or is it `callme("HelloWorld5")`? Verify._
 
 ### Workaround: Message Pump
 
