@@ -4,6 +4,6 @@ Note! Because WebDialogs are embedded browser controls they behave differently t
 
 But what you can do is include the meta tag `<meta http-equiv="X-UA-Compatible" content="IE=8"/>`. Note that this meta tag should be placed at the top of the `<head>` tag.
 
-In order to always use the latest mode, specify `edge`: `<meta http-equiv="X-UA-Compatible" content="IE=8"/>`.
+In order to always use the latest mode, specify `edge`: `<meta http-equiv="X-UA-Compatible" content="IE=edge"/>`.
 
 Beware that the user agent string will still report `MSIE 7.0` for embedded WebBrowsers - even though you use IE8 mode. This differs from when you test the same HTML in the normal web browser where it returns `MSIE 8.0`. To check the rendering mode: `document.documentMode`.
